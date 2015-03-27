@@ -16,10 +16,18 @@ Repeated Mediated Deletions are represented as sets of block arrows connected by
 Simple Sequence Repeats are represented as small rectangles. They are also color coded with the same scale that is used for Repeat Mediated Deletions. Click on an individual SSR to zoom in to the nucleotide level and see the actual series of nucleotides. Hovering over an SSR also shows the individual nucleotides.
 
 ## The Results Table ##
-The Results Table shows the same information about RMDs and SSRs as the Results Viewer, but in a more precise tabular format. It is divided into the following fields:
+The Results Table shows the same information about RMDs and SSRs as the Results Viewer, but in a more precise tabular format. Click on any of the column headers to sort them. The Results Table is divided into the following fields:
 ### Location ###
+Location(s) of SSR or RMD in nucleotides relative to the start of the sequence.
 ### Length ###
+The length of any individual repeating unit. For an SSR the repeating unit would be 'AT' if the whole SSR is 'ATATATAT'. The length in this example is 2. For an RMD, this is the length of an individual homology.
+### Sequence ###
+The sequence of any individual repeating unit. This is only shown for SSRs. From the example above, 'AT' would be the repeating unit in an SSR of 'ATATATAT'. The repeating units for RMDs tend to be too long to display in a table.
 ### Count ###
+Count refers to the number of times an individual repeating unit occurs. For example, for an SSR that is 'ATATATAT', the individual repeating unit is 'AT' and the count is 4. For RMDs, the count is almost always 2.
 ### Type ###
+Type refers to the type of the repeating element, either a Simple Sequence Repeat (SSR) or a Repeat Mediated Deletion (RMD). An SSR is defined as having a repeating unit length of 15 nucleotides or less. An RMD is defined as having a repeating unit length of greater than 15 nucleotides.
 ### Rate ###
+The predicted mutation rate or recombination rate in events per cell per generation.
 ### Export as CSV ###
+Click the 'Download CSV' button in the top right corner to download the table as a CSV file.
