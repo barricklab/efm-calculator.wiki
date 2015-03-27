@@ -9,7 +9,7 @@ The Relative Instability Prediction (RIP) score predicts the overall mutational 
 ## Results Viewer ##
 The Results Viewer is a visual representation of the sequence and the scale on the top is in nucleotides. The Results Viewer displays annotated regions, BioBrick part numbers (if applicable), sequence length, RMDs, and SSRs. The bar on the left controls the zoom level, and once zoomed in, the Results Viewer scrolls left and right.
 ### Annotated Regions, BioBrick Part Numbers, and Sequence Length ###
-If the user submits a file format with annotations (GenBank or BioBrick XML), the first one or two columns will show those annotations, also referred to as features. Hover your mouse over any of those colored regions and the name of that feature will be displayed. The blue bar shows the length of the whole sequence.
+If the user submits a file format with annotations (GenBank or BioBrick XML), the first one or two rows will show those annotations, also referred to as features. Hover your mouse over any of those colored regions and the name of that feature will be displayed. The blue bar shows the length of the whole sequence.
 ### Repeat Mediated Deletions ###
 Repeated Mediated Deletions are represented as sets of block arrows connected by a straight line. They are color coded based on predicted recombination rate. Red indicates a higher predicted rate, and yellow indicates a lower rate. The region connected by a line between block arrows shows the portion of the sequence that is likely to be deleted by recombination. Hovering over an RMD shows its predicted recombination rate.
 ### Simple Sequence Repeats ###
