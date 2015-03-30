@@ -9,9 +9,9 @@ If you submit a sequence in a format that supports annotations, such as GenBank 
 # Interpreting Results #
 The results page is split into three sections, the RIP Score, the Results Viewer, and the Results Table.
 ## RIP Score ##
-The Relative Instability Prediction (RIP) score predicts the overall mutational stability of device sequence. A higher score means the sequence is less stable and a lower score means that it is more stable. The RIP score is the sum of the predicted mutation rates for RMDs, SSRs, and BPSs, divided by the mutation rate of BPSs. 
+The Relative Instability Prediction (RIP) score predicts the overall mutational stability of device sequence. A higher score means the sequence is less stable and a lower score means that it is more stable. The RIP score is the sum of the predicted mutation rates for RMDs, SSRs, and BPSs, divided by the mutation rate of BPSs. All repeat sites detected contribute to the RIP score.
 ## Results Viewer ##
-The Results Viewer is a visual representation of the sequence and the scale on the top is in nucleotides. The Results Viewer displays annotated regions, BioBrick part numbers (if applicable), sequence length, RMDs, and SSRs. The bar on the left controls the zoom level, and once zoomed in, the Results Viewer scrolls left and right.
+The Results Viewer is a visual representation of the sequence and the scale on the top is in nucleotides. The Results Viewer displays annotated regions, BioBrick part numbers (if applicable), sequence length, RMDs, and SSRs. The bar on the left controls the zoom level, and once zoomed in, the Results Viewer scrolls left and right. Only repeat sites with predicted rates of greater than 1.0E-10 are displayed in the Results Viewer. 
 ### Annotated Regions, BioBrick Part Numbers, and Sequence Length ###
 If the user submits a file format with annotations (GenBank or BioBrick XML), the first one or two rows will show those annotations, also referred to as features. Hover your mouse over any of those colored regions and the name of that feature will be displayed. The blue bar shows the length of the whole sequence.
 ### Repeat Mediated Deletions ###
@@ -20,7 +20,7 @@ Repeated Mediated Deletions are represented as sets of block arrows connected by
 Simple Sequence Repeats are represented as small rectangles. They are also color coded with the same scale that is used for Repeat Mediated Deletions. Click on an individual SSR to zoom in to the nucleotide level and see the actual series of nucleotides. Hovering over an SSR also shows the individual nucleotides.
 
 ## The Results Table ##
-The Results Table shows the same information about RMDs and SSRs as the Results Viewer, but in a more precise tabular format. Click on any of the column headers to sort them. The Results Table is divided into the following fields:
+The Results Table shows the same information about RMDs and SSRs as the Results Viewer, but in a more precise tabular format. Only repeat sites with predicted rates of greater than 1.0E-10 are displayed in the Results Table. Click on any of the column headers to sort them. The Results Table is divided into the following fields:
 ### Location ###
 Location(s) of SSR or RMD in nucleotides relative to the start of the sequence.
 ### Length ###
@@ -34,4 +34,4 @@ Type refers to the type of the repeating element, either a Simple Sequence Repea
 ### Rate ###
 The predicted mutation rate or recombination rate in events per cell per generation.
 ### Export as CSV ###
-Click the 'Download CSV' button in the top right corner to download the table as a CSV file.
+Click the 'Download CSV' button in the top right corner to download the table as a CSV file. Please note, only repeat sites with predicted rates of greater than 1.0E-10 are available for download. 
