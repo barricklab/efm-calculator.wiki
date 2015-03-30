@@ -1,7 +1,11 @@
 # What is the EFM Calculator? #
 This page is a work in progress.
 # Submitting a Sequence #
-_Coming soon._
+Upload a sequence for analysis in FASTA, GenBank, or Biobrick XML format. Alternatively, you may paste a sequence into the textbox.
+### Choosing a Chassis Organism ###
+The EFM Calculator will calculate rates for sequences in three different chassis organisms: _E. coli_, _E. coli_ RecA-, and _S. cerevisiae_. 
+### Annotated Sequences ###
+If you submit a sequence in a format that supports annotations, such as GenBank and BioBrick XML, you have the option of only searching for hypermutable sites that overlap with annotated regions of the sequence.
 # Interpreting Results #
 The results page is split into three sections, the RIP Score, the Results Viewer, and the Results Table.
 ## RIP Score ##
