@@ -34,4 +34,6 @@ Type refers to the type of the repeating element, either a Simple Sequence Repea
 ### Rate ###
 The predicted mutation rate or recombination rate in events per cell per generation.
 ### Export as CSV ###
-Click the 'Download CSV' button in the top right corner to download the table as a CSV file. Please note, only repeat sites with predicted rates of greater than 1.0E-10 are available for download. 
+Click the 'Download CSV' button in the top right corner to download the table as a CSV file. Please note, only repeat sites with predicted rates of greater than 1.0E-10 are available for download.
+# Licensing #
+The EFM Calculator is for non-commercial use only.
