@@ -36,4 +36,4 @@ The predicted mutation rate or recombination rate in events per cell per generat
 ### Export as CSV ###
 Click the 'Download CSV' button in the top right corner to download the table as a CSV file. Please note, only repeat sites with predicted rates of greater than 1.0E-10 are available for download.
 # Licensing #
-The EFM Calculator is for non-commercial use only.
+The EFM Calculator is for non-commercial use only. The EFM Calculator is licensed under the University of Texas Research License. Please see the github repository for a 'LICENSE.pdf' file.
