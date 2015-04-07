@@ -1,5 +1,5 @@
 # What is the EFM Calculator? #
-This page is a work in progress.
+The Evolutionary Failure Mode (EFM) Calculator is a web-based tool that predicts hypermutable sites in a submitted sequence. 
 # Submitting a Sequence #
 Upload a sequence for analysis in FASTA, GenBank, or Biobrick XML format. Alternatively, you may paste a sequence into the textbox.
 ### Choosing a Chassis Organism ###
