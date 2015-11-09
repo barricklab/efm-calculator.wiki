@@ -3,7 +3,7 @@ The Evolutionary Failure Mode (EFM) Calculator is a web-based tool that predicts
 # Submitting a Sequence #
 Upload a sequence for analysis in FASTA, GenBank, or Biobrick XML format. Alternatively, you may paste a sequence into the textbox.
 ### Choosing a Chassis Organism ###
-The EFM Calculator will calculate rates for sequences in three different chassis organisms: _E. coli_ and _E. coli_ RecA-. 
+The EFM Calculator will calculate rates for sequences in two different chassis organisms: _E. coli_ and _E. coli_ RecA-. 
 ### Annotated Sequences ###
 If you submit a sequence in a format that supports annotations, such as GenBank and BioBrick XML, you have the option of only searching for hypermutable sites that overlap with annotated regions of the sequence.
 # Interpreting Results #
